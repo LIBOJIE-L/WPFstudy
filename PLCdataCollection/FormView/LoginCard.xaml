@@ -1,0 +1,15 @@
+﻿<Window x:Class="PLCdataCollection.FormView.LoginCard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PLCdataCollection.FormView"
+        mc:Ignorable="d"
+        Title="刷卡登录" Height="252" Width="735" Loaded="Window_Loaded">
+    <Grid>
+        <StackPanel Orientation="Vertical" VerticalAlignment="Center" >
+            <Label Content="刷卡登录" HorizontalAlignment="Center" FontSize="175"/>
+        </StackPanel>
+        <TextBox Name="PsdtextBox" Height="22" Margin="322,248,0,0" Text="" Width="220" Loaded="TextBox_Loaded" TextChanged="PsdtextBox_TextChanged"/>
+    </Grid>
+</Window>

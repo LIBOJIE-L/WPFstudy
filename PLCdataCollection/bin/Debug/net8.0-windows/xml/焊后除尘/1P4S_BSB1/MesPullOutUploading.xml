@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesPullOutUploadingParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesPullOutUploadingParameters>
+    <Header>除尘风速</Header>
+    <ParametersMESName>CCFS</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64438.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>true</WhetherUploading>
+    <WhetherInitial>true</WhetherInitial>
+    <RepetitionVerify>true</RepetitionVerify>
+    <DataQuantityPath>DB730.59088.0</DataQuantityPath>
+    <DataQuantityType>uint</DataQuantityType>
+    <DataIncrementValue>4</DataIncrementValue>
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>毛刷转速</Header>
+    <ParametersMESName>MSZS</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64478.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>true</WhetherUploading>
+    <WhetherInitial>true</WhetherInitial>
+    <RepetitionVerify>true</RepetitionVerify>
+    <DataQuantityPath>DB730.59090.0</DataQuantityPath>
+    <DataQuantityType>uint</DataQuantityType>
+    <DataIncrementValue>4</DataIncrementValue>
+  </MesPullOutUploadingParameters>
+</ArrayOfMesPullOutUploadingParameters>

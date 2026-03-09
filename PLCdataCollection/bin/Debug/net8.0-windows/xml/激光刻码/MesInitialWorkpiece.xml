@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesInitialWorkpieceParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesInitialWorkpieceParameters>
+    <ParametersName>url</ParametersName>
+    <ParametersExplain>WSDL地址</ParametersExplain>
+    <ParametersPrice>http://lymesb.catlbattery.com:8103/atlmeswebservice/MiFindCustomAndSfcDataServiceService?wsdl</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>timeout</ParametersName>
+    <ParametersExplain>超时时间，毫秒</ParametersExplain>
+    <ParametersPrice>5000</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>userName</ParametersName>
+    <ParametersExplain>服务器主用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>password</ParametersName>
+    <ParametersExplain>服务器用户密码</ParametersExplain>
+    <ParametersPrice>CA@TLmespcml29</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>site</ParametersName>
+    <ParametersExplain>设备所在站点</ParametersExplain>
+    <ParametersPrice>2100</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>user</ParametersName>
+    <ParametersExplain>操作用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+  <MesInitialWorkpieceParameters>
+    <ParametersName>operation</ParametersName>
+    <ParametersExplain>工位</ParametersExplain>
+    <ParametersPrice>BUSWLD</ParametersPrice>
+  </MesInitialWorkpieceParameters>
+</ArrayOfMesInitialWorkpieceParameters>

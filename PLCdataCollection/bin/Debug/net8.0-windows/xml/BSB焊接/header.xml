@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfHeader xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Header>
+    <InOutStandingHeader>模组码/Model code/Zellcode~PN码/PN code~模组类型/Module type/Modultyp~操作/operation/Betrieb~结果/result/Ergebnis~时间/time/Zeit</InOutStandingHeader>
+    <UserHeader>账号~密码~权限~创建时间</UserHeader>
+  </Header>
+</ArrayOfHeader>

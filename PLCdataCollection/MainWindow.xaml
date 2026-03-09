@@ -1,0 +1,120 @@
+﻿<Window x:Class="PLCdataCollection.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PLCdataCollection"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="MainWindow" Height="808" Width="1402" Loaded="Window_Loaded" Closing="Window_Closing">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <!--左侧菜单栏-->
+            <Menu Grid.Column="0" Height="auto" Padding="5" FontSize="13" VerticalAlignment="Center" >
+                <MenuItem Header="用户登录">
+                    <MenuItem Name="loginCard" Header="刷卡登录" Click="Login_Click"/>
+                    <MenuItem Name="closeAccount" Header="注销" IsEnabled="False" Click="closeAccount_Click"></MenuItem>
+                </MenuItem>
+                <MenuItem Name="lookOver" Header="查看" IsEnabled="False">
+                    <MenuItem Header="PLC信号灯"></MenuItem>
+                    <MenuItem Header="程序日记"></MenuItem>
+                    <MenuItem Header="MES交互信息"></MenuItem>
+                </MenuItem>
+                <MenuItem Name="adminIstrator" Header="管理" IsEnabled="False">
+                    <MenuItem Name="userManagement" Header="用户管理" IsEnabled="False" Click="userManagement_Click"></MenuItem>
+                    <MenuItem Header="工位切换">
+                        <MenuItem Name="CFHJ" Header="侧缝焊接" Click="CFHJ_Click"></MenuItem>
+                        <MenuItem Name="JGKM" Header="激光刻码" Click="JGKM_Click"></MenuItem>
+                        <MenuItem Name="JZPZ" Header="极柱拍照" Click="JZPZ_Click"></MenuItem>
+                        <MenuItem Name="CCSSL" Header="CCS上料" Click="CCSSL_Click"></MenuItem>
+                        <MenuItem Name="BSBHJ" Header="BSB焊接" Click="BSBHJ_Click"></MenuItem>
+                        <MenuItem Name="NPHJ" Header="镍片焊接" Click="NPHJ_Click"></MenuItem>
+                        <MenuItem Name="SLBHJ" Header="水冷板焊接" Click="SLBHJ_Click"></MenuItem>
+                        <MenuItem Name="HZJC" Header="焊中检查" Click="HZJC_Click"></MenuItem>
+                        <MenuItem Name="HHXX" Header="焊后铣削" Click="HHXX_Click"></MenuItem>
+                        <MenuItem Name="HHCC" Header="焊后除尘" Click="HHCC_Click"></MenuItem>
+                    </MenuItem>
+                    <MenuItem Header="配方管理"></MenuItem>
+                </MenuItem>
+                <MenuItem Name="setValue" Header="设置" IsEnabled="False">
+                    <MenuItem Header="PLC参数设置"></MenuItem>
+                    <MenuItem Header="FTP参数设置"></MenuItem>
+                    <MenuItem Header="MES表配置">
+                        <MenuItem Header="进站配置"></MenuItem>
+                        <MenuItem Header="出站配置"></MenuItem>
+                        <MenuItem Header="首件配置"></MenuItem>
+                        <MenuItem Header="上传参数表"></MenuItem>
+                        <MenuItem Header="电芯校验配置"></MenuItem>
+                        <MenuItem Header="侧板出站上传参数"></MenuItem>
+                    </MenuItem>
+                    <MenuItem Header="PLC交互表配置"></MenuItem>
+                    <MenuItem Header="离线参数配置"></MenuItem>
+                    <MenuItem Header="文件路径设置"></MenuItem>
+                </MenuItem>
+                <MenuItem Header="语言">
+                    <MenuItem Header="中文"></MenuItem>
+                    <MenuItem Header="English"></MenuItem>
+                    <MenuItem Header="German"></MenuItem>
+                </MenuItem>
+            </Menu>
+            <!--右侧状态栏-->
+            <StackPanel Grid.Column="1" Background="#f0f0f0">
+                <StackPanel HorizontalAlignment="Right" Orientation="Horizontal">
+                    <Label Content="登录用户："/>
+                    <Label Name="userNameText" Content="null" MinWidth="40"/>
+                    <Border Width="1" Background="Gray" Margin="3 6 3 6"/>
+                    <Label Content="设备标识："/>
+                    <Label Name="deviveIdentification" Content="null" MinWidth="40"/>
+                    <Border Width="1" Background="Gray" Margin="3 6 3 6"/>
+                    <Label Content="工序名称："/>
+                    <Label Name="workstationName" Content="null" MinWidth="40"/>
+                    <Border Width="1" Background="Gray" Margin="3 6 3 6"/>
+                    <Label Content="采集模式："/>
+                    <Label Content="在线" Foreground="Green"/>
+                    <Border Width="1" Background="Gray" Margin="3 6 3 6"/>
+                    <Label Content="PLC连接状态："/>
+                    <Label Content="null" MinWidth="40"/>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+        <TabControl Grid.Row="1">
+            <TabItem Header="进出站信息">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition Width="287"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid Grid.Column="0">   <!--进站信息第一列-->
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition Height="136"/>
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0" BorderBrush="Gray" BorderThickness="1" Margin="5" CornerRadius="5">
+                            <DataGrid Name="DataGridStation" 
+                                      AutoGenerateColumns="True" ColumnHeaderHeight="35"/>
+                        </Border>
+                        <GroupBox Grid.Row="1" Header="异常日记">
+                            <TextBox AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"></TextBox>
+                        </GroupBox>
+                    </Grid>
+                    <GroupBox Grid.Column="1" Header="程序日记">
+                        <TextBox AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"></TextBox>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+            <TabItem Header="本地数据">
+            </TabItem>
+            <!--<TabItem Header="WDD极柱展示">
+                
+            </TabItem>-->
+        </TabControl>
+    </Grid>
+</Window>

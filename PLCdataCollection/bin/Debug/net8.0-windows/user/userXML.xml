@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfUserParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UserParameters>
+    <userName>TS123</userName>
+    <userPassword>123456789</userPassword>
+    <userPermissions>管理员</userPermissions>
+    <cancellationTime>3</cancellationTime>
+  </UserParameters>
+  <UserParameters>
+    <userName>员工1</userName>
+    <userPassword>987654321</userPassword>
+    <userPermissions>管理员</userPermissions>
+    <cancellationTime>3</cancellationTime>
+  </UserParameters>
+  <UserParameters>
+    <userName>员工2</userName>
+    <userPassword>234567890</userPassword>
+    <userPermissions>管理员</userPermissions>
+    <cancellationTime>4</cancellationTime>
+  </UserParameters>
+  <UserParameters>
+    <userName>李博杰</userName>
+    <userPassword>99998888</userPassword>
+    <userPermissions>操作员</userPermissions>
+    <cancellationTime>5</cancellationTime>
+  </UserParameters>
+</ArrayOfUserParameters>

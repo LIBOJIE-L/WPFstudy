@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesPullOutUploadingParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesPullOutUploadingParameters>
+    <Header>极柱高度</Header>
+    <ParametersMESName>JZGD</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB735.4076.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>true</WhetherUploading>
+    <WhetherInitial>true</WhetherInitial>
+    <RepetitionVerify>true</RepetitionVerify>
+    <DataQuantityPath>DB735.20590.0</DataQuantityPath>
+    <DataQuantityType>uint</DataQuantityType>
+    <DataIncrementValue>4</DataIncrementValue>
+  </MesPullOutUploadingParameters>
+</ArrayOfMesPullOutUploadingParameters>

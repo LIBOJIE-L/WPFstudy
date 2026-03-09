@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesPullOutUploadingParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesPullOutUploadingParameters>
+    <Header>CCS条码1</Header>
+    <ParametersMESName>CCSTM</ParametersMESName>
+    <ParametersMESType>TEXT</ParametersMESType>
+    <PLCAddres />
+    <ParametersPLCType>STRING</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>true</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+  </MesPullOutUploadingParameters>
+</ArrayOfMesPullOutUploadingParameters>

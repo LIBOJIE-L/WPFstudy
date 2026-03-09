@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesPullOutUploadingParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesPullOutUploadingParameters>
+    <Header>LWM结果</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.62248.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath>DB730.59088.0</DataQuantityPath>
+    <DataQuantityType>uint</DataQuantityType>
+    <DataIncrementValue>4</DataIncrementValue>
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>LWM连二累三屏蔽</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64338.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath />
+    <DataQuantityType />
+    <DataIncrementValue />
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>LWM连二累三NC</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64342.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath />
+    <DataQuantityType />
+    <DataIncrementValue />
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>LWM连二累三单点NC</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64346.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath />
+    <DataQuantityType />
+    <DataIncrementValue />
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>LWM有连二无累三单点报警</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64350.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath />
+    <DataQuantityType />
+    <DataIncrementValue />
+  </MesPullOutUploadingParameters>
+  <MesPullOutUploadingParameters>
+    <Header>LWM无连二有累三单点报警</Header>
+    <ParametersMESName>LWM</ParametersMESName>
+    <ParametersMESType>NUMBER</ParametersMESType>
+    <PLCAddres>DB730.64354.0</PLCAddres>
+    <ParametersPLCType>FLOAT</ParametersPLCType>
+    <ParametersUpperLimit>-</ParametersUpperLimit>
+    <ParametersLowerLimit>-</ParametersLowerLimit>
+    <WhetherUploading>false</WhetherUploading>
+    <WhetherInitial>false</WhetherInitial>
+    <RepetitionVerify>false</RepetitionVerify>
+    <DataQuantityPath />
+    <DataQuantityType />
+    <DataIncrementValue />
+  </MesPullOutUploadingParameters>
+</ArrayOfMesPullOutUploadingParameters>

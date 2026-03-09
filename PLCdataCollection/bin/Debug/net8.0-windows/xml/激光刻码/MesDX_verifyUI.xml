@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesDX_verifyParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesDX_verifyParameters>
+    <ParametersName>url</ParametersName>
+    <ParametersExplain>WSDL地址</ParametersExplain>
+    <ParametersPrice>http://lymesb.catlbattery.com:8103/atlmeswebservice/MiFindCustomAndSfcDataServiceService?wsdl</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>timeout</ParametersName>
+    <ParametersExplain>超时时间，毫秒</ParametersExplain>
+    <ParametersPrice>5000</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>userName</ParametersName>
+    <ParametersExplain>服务器主用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>password</ParametersName>
+    <ParametersExplain>服务器用户密码</ParametersExplain>
+    <ParametersPrice>CA@TLmespcml29</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>site</ParametersName>
+    <ParametersExplain>设备所在站点</ParametersExplain>
+    <ParametersPrice>2100</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>userId</ParametersName>
+    <ParametersExplain>操作用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>sfcMode</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice />
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>isCheckSequence</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice />
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>sfcMode</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice />
+  </MesDX_verifyParameters>
+  <MesDX_verifyParameters>
+    <ParametersName>itemGroup</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice />
+  </MesDX_verifyParameters>
+</ArrayOfMesDX_verifyParameters>

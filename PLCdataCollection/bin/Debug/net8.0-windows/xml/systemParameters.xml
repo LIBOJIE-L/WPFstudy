@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfSystemParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SystemParameters>
+    <currentLocation>BSB焊接</currentLocation>
+    <ProgramLogPath>D:\MESData</ProgramLogPath>
+    <MESLogPath>D:\MESLog</MESLogPath>
+    <LogClearTime>30</LogClearTime>
+    <VoluntarilyLogOut>5</VoluntarilyLogOut>
+    <deviceIdentification>MZ2208-99</deviceIdentification>
+    <dayShift>8</dayShift>
+    <nightShift>20</nightShift>
+    <ModuleCode>123456789</ModuleCode>
+    <PNCode>123</PNCode>
+    <ModuleType>1P24S</ModuleType>
+    <Language>中</Language>
+    <FormulaName>1P20S</FormulaName>
+  </SystemParameters>
+</ArrayOfSystemParameters>

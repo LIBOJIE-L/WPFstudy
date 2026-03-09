@@ -1,0 +1,369 @@
+<?xml version="1.0"?>
+<ArrayOfLanguage xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<Language>
+    <Chinese>系统文件读取成功</Chinese>
+    <English>system file is read successfully. Procedure</English>
+    <German>Die systemdatei ist erfolgreich gelesen</German>
+</Language>
+<Language>
+    <Chinese>调试</Chinese>
+    <English>debugging</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>致命错误</Chinese>
+    <English>fatal error</English>
+    <German>fatal irrig</German>
+</Language>
+<Language>
+    <Chinese>错误</Chinese>
+    <English>error</English>
+    <German>irrig</German>
+</Language>
+<Language>
+    <Chinese>信息</Chinese>
+    <English>information</English>
+    <German>botschaft</German>
+</Language>
+<Language>
+    <Chinese>警告</Chinese>
+    <English>warning</English>
+    <German>Warnung</German>
+</Language>
+<Language>
+    <Chinese>登录用户</Chinese>
+    <English>log on user</English>
+    <German>Benutzer anmelden</German>
+</Language>
+<Language>
+    <Chinese>权限</Chinese>
+    <English>jurisdiction</English>
+    <German>Zust?ndigkeit</German>
+</Language>
+<Language>
+    <Chinese>程序即将关闭,是否退出？</Chinese>
+    <English>The program is about to close. Would you like to exit?</English>
+    <German>Das programm wird geschlossen. Beenden sie es?</German>
+</Language>
+<Language>
+    <Chinese>用户修改日记清除时间</Chinese>
+    <English>user changed the diary clearing time. Procedure</English>
+    <German>Benutzer ?ndern ?ndern tagebücher die dauer der purge</German>
+</Language>
+<Language>
+    <Chinese>【MES】数据已接收！\r\n【MES】MES出站成功!\r\n\r\n</Chinese>
+    <English>[MES] Data received! \r\n【MES】MES outbound success! \r\n\r\n</English>
+    <German>Entrez! Entrez! Ein signal! Was sagen sie? \r, n! Los! \r\n\r\n</German>
+</Language>
+<Language>
+    <Chinese>提示</Chinese>
+    <English>prompt</English>
+    <German>prompt</German>
+</Language>
+<Language>
+    <Chinese>MES进站审核失败</Chinese>
+    <English>MES pit stop audit failed</English>
+    <German>MES-Boxenstopp-Audit fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>警告</Chinese>
+    <English>warn</English>
+    <German>warnen</German>
+</Language>
+<Language>
+    <Chinese>原因</Chinese>
+    <English>cause</English>
+    <German>verursachen</German>
+</Language>
+<Language>
+    <Chinese>解决办法</Chinese>
+    <English>Workaround</English>
+    <German>Problemumgehung</German>
+</Language>
+<Language>
+    <Chinese>处理人员</Chinese>
+    <English>Handling personnel</English>
+    <German>Umgang mit Personal</German>
+</Language>
+<Language>
+    <Chinese>MES审核失败</Chinese>
+    <English>MES audit failed</English>
+    <German>MES-Audit fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>不存在于当前的报错文档中！请提供文档进行更新</Chinese>
+    <English>Does not exist in the current error document! Please provide documentation for updates</English>
+    <German>Existiert nicht im aktuellen Fehlerdokument! Bitte stellen Sie die Dokumentation für Updates bereit</German>
+</Language>
+<Language>
+    <Chinese>【MES】数据已接收！</Chinese>
+    <English>【MES】Data received!</English>
+    <German>【MES】Empfangene Daten!</German>
+</Language>
+<Language>
+    <Chinese>【MES】MES进站成功!</Chinese>
+    <English>【MES】MES pit station successful!</English>
+    <German>【MES】MES-Boxenstation erfolgreich!</German>
+</Language>
+<Language>
+    <Chinese>MES配置参数异常!</Chinese>
+    <English>MES configuration parameters are abnormal!</English>
+    <German>MES-Konfigurationsparameter sind abnormal!</German>
+</Language>
+<Language>
+    <Chinese>错误</Chinese>
+    <English>mistake</English>
+    <German>Fehler</German>
+</Language>
+<Language>
+    <Chinese>出站模组码</Chinese>
+    <English>Outbound module code</English>
+    <German>Ausgehender Modulcode</German>
+</Language>
+<Language>
+    <Chinese>【MES】MES出站审核失败</Chinese>
+    <English>【MES】The outbound audit of MES failed</English>
+    <German>【MES】Die ausgehende Prüfung des MES ist fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>【MES】MES出站成功!</Chinese>
+    <English>【MES】MES outbound successful!</English>
+    <German>【MES】MES Outbound erfolgreich!</German>
+</Language>
+<Language>
+    <Chinese>异常</Chinese>
+    <English>abnormal</English>
+    <German>abnorm</German>
+</Language>
+<Language>
+    <Chinese>PLC参数文件读取异常</Chinese>
+    <English>PLC Parameter file read exception</English>
+    <German>PLC Leseausnahme der Parameterdatei</German>
+</Language>
+<Language>
+    <Chinese>读取PLC地址失败</Chinese>
+    <English>Failed to read PLC address</English>
+    <German>Lesen PLC Adresse fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>OPC读取异常</Chinese>
+    <English>OPC Read exception</English>
+    <German>OPC Leseausnahme</German>
+</Language>
+<Language>
+    <Chinese>OPC Event处理异常</Chinese>
+    <English>OPC Event Handle exceptions</English>
+    <German>OPC Event Behandeln von Ausnahmen</German>
+</Language>
+<Language>
+    <Chinese>心跳发送异常</Chinese>
+    <English>The heartbeat is sent abnormally</English>
+    <German>Der Herzschlag wird abnormal gesendet</German>
+</Language>
+<Language>
+    <Chinese>读PLC错误</Chinese>
+    <English>Read PLC error</English>
+    <German>lesen PLC Fehler</German>
+</Language>
+<Language>
+    <Chinese>PLC连接成功</Chinese>
+    <English>PLC The connection is successful</English>
+    <German>PLC Die Verbindung ist erfolgreich</German>
+</Language>
+<Language>
+    <Chinese>PLC连接失败</Chinese>
+    <English> PLC Connection failed</English>
+    <German>PLC Verbindung fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>参数值超限</Chinese>
+    <English>The parameter value is exceeded</English>
+    <German>Der Parameterwert wird überschritten</German>
+</Language>
+<Language>
+    <Chinese>接受到进站</Chinese>
+    <English>Accept to the pit stop</English>
+    <German>Akzeptieren Sie den Boxenstopp</German>
+</Language>
+<Language>
+    <Chinese>触发信号</Chinese>
+    <English>Trigger signal</English>
+    <German>Triggersignal</German>
+</Language>
+<Language>
+    <Chinese>进站</Chinese>
+    <English>Pitted</English>
+    <German>Entsteint</German>
+</Language>
+<Language>
+    <Chinese>条码为空</Chinese>
+    <English>The barcode is empty</English>
+    <German>Der Barcode ist leer</German>
+</Language>
+<Language>
+    <Chinese>进站NG</Chinese>
+    <English>Pitted NG</English>
+    <German>Entsteint NG</German>
+</Language>
+<Language>
+    <Chinese>条码</Chinese>
+    <English>Barcode</English>
+    <German>Barcode</German>
+</Language>
+<Language>
+    <Chinese>进入离线模式</Chinese>
+    <English>Enter offline mode</English>
+    <German>Wechseln Sie in den Offline-Modus</German>
+</Language>
+<Language>
+    <Chinese>进入在线模式</Chinese>
+    <English>Enter online mode</English>
+    <German>Wechseln Sie in den Online-Modus</German>
+</Language>
+<Language>
+    <Chinese>失败</Chinese>
+    <English>fail</English>
+    <German>Fehler</German>
+</Language>
+<Language>
+    <Chinese>成功</Chinese>
+    <English>succeed</English>
+    <German>gelingen</German>
+</Language>
+<Language>
+    <Chinese>接受到出站</Chinese>
+    <English>Accept to outbound</English>
+    <German>Akzeptieren für ausgehenden Datenverkehr</German>
+</Language>
+<Language>
+    <Chinese>出站</Chinese>
+    <English>cause</English>
+    <German>Auslaufend</German>
+</Language>
+<Language>
+    <Chinese>出站NG</Chinese>
+    <English>Outbound</English>
+    <German>verursachen</German>
+</Language>
+<Language>
+    <Chinese>报警</Chinese>
+    <English>alarm</English>
+    <German>Alarm</German>
+</Language>
+<Language>
+    <Chinese>信号</Chinese>
+    <English>Signal</English>
+    <German>Signal</German>
+</Language>
+<Language>
+    <Chinese>接受到首件触发信号</Chinese>
+    <English>First article trigger signal received</English>
+    <German>Erster Artikel Triggersignal empfangen</German>
+</Language>
+<Language>
+    <Chinese>首件条码为空</Chinese>
+    <English>The first article barcode is empty</English>
+    <German>Der erste Artikelbarcode ist leer</German>
+</Language>
+<Language>
+    <Chinese>首件NG</Chinese>
+    <English>First article NG</English>
+    <German>Erster Artikel NG</German>
+</Language>
+<Language>
+    <Chinese>首件条码</Chinese>
+    <English>First article barcode</English>
+    <German>Barcode des ersten Artikels</German>
+</Language>
+<Language>
+    <Chinese>首件OK</Chinese>
+    <English>First article OK</English>
+    <German>Erster Artikel OK</German>
+</Language>
+<Language>
+    <Chinese>进站OK</Chinese>
+    <English>Pitted OK</English>
+    <German>Entsteint OK</German>
+</Language>
+<Language>
+    <Chinese>首件进入离线模式</Chinese>
+    <English>The first article goes into offline mode</English>
+    <German>Der erste Artikel geht in den Offline-Modus</German>
+</Language>
+<Language>
+    <Chinese>首件进入在线模式</Chinese>
+    <English>The first article goes into online mode</English>
+    <German>Der erste Artikel geht in den Online-Modus</German>
+</Language>
+<Language>
+    <Chinese>首件失败</Chinese>
+    <English>First article failed</English>
+    <German>Erster Artikel fehlgeschlagen</German>
+</Language>
+<Language>
+    <Chinese>首件成功</Chinese>
+    <English>First article success</English>
+    <German>Erster Artikelerfolg</German>
+</Language>
+<Language>
+    <Chinese>PLC连接成功</Chinese>
+    <English> PLC The connection is successful</English>
+    <German>PLC Die Verbindung ist erfolgreich</German>
+</Language>
+<Language>
+    <Chinese>PLC连接失败</Chinese>
+    <English>PLC Connection failed</English>
+    <German>PLC Verbindung fehlgeschlagen</German>
+</Language>
+
+<Language>
+    <Chinese>侧缝焊接</Chinese>
+    <English>Side seam welding</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>激光刻码</Chinese>
+    <English>Laser engraving</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>极柱拍照</Chinese>
+    <English>Pole photography</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>CCS上料</Chinese>
+    <English>CCS Feeding</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>BSB焊接</Chinese>
+    <English>BSB welding</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>镍片焊接</Chinese>
+    <English>Nickel sheet  welding</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>水冷板焊接</Chinese>
+    <English>Welding of water-cooled plate</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>焊后除尘</Chinese>
+    <English>Post welding dust removal</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>焊中检测</Chinese>
+    <English>During welding inspection</English>
+    <German>inbetriebnahmen</German>
+</Language>
+<Language>
+    <Chinese>焊后铣削</Chinese>
+    <English>Post welding milling</English>
+    <German>inbetriebnahmen</German>
+</Language>
+</ArrayOfLanguage>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="gb2312"?>
+<ArrayOfMesPullInParameters xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MesPullInParameters>
+    <ParametersName>url</ParametersName>
+    <ParametersExplain>WSDL地址</ParametersExplain>
+    <ParametersPrice>http://lymesb.catlbattery.com:8103/atlmeswebservice/MiFindCustomAndSfcDataServiceService?wsdl</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>timeout</ParametersName>
+    <ParametersExplain>超时时间，毫秒</ParametersExplain>
+    <ParametersPrice>5000</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>userName</ParametersName>
+    <ParametersExplain>服务器主用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>password</ParametersName>
+    <ParametersExplain>服务器用户密码</ParametersExplain>
+    <ParametersPrice>CA@TLmespcml29</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>site</ParametersName>
+    <ParametersExplain>设备所在站点</ParametersExplain>
+    <ParametersPrice>2100</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>user</ParametersName>
+    <ParametersExplain>操作用户</ParametersExplain>
+    <ParametersPrice>SUP_LYB_ML29</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>operation</ParametersName>
+    <ParametersExplain>工位</ParametersExplain>
+    <ParametersPrice>BUSWLD</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>operationRevision</ParametersName>
+    <ParametersExplain>工位版本</ParametersExplain>
+    <ParametersPrice>#</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>activity</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice>EAP_WS</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>resource</ParametersName>
+    <ParametersExplain>设备资源号</ParametersExplain>
+    <ParametersPrice>MLWMA01H</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>modeProcessSfc</ParametersName>
+    <ParametersExplain>过站模式</ParametersExplain>
+    <ParametersPrice>MODE_START_SFC</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>dataField</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice>XPXS</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>cateory</ParametersName>
+    <ParametersExplain>38</ParametersExplain>
+    <ParametersPrice>XPXS</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>sfcOrder</ParametersName>
+    <ParametersExplain>SFC工单</ParametersExplain>
+    <ParametersPrice />
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>targetOrder</ParametersName>
+    <ParametersExplain>目标工单</ParametersExplain>
+    <ParametersPrice />
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>masterDataArray</ParametersName>
+    <ParametersExplain>38</ParametersExplain>
+    <ParametersPrice />
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>findSfcByInventory</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice>true</ParametersPrice>
+  </MesPullInParameters>
+  <MesPullInParameters>
+    <ParametersName>dataField1</ParametersName>
+    <ParametersExplain />
+    <ParametersPrice>ADDITION</ParametersPrice>
+  </MesPullInParameters>
+</ArrayOfMesPullInParameters>
